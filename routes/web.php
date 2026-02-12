@@ -55,5 +55,5 @@ Route::post('/login', function (Request $request) {
 Route::resource('aulas', AulaController::class);
 
 
-Route::livewire('/aulas', 'pages::aulas.index')
-    ->name('desarrolladora.index');
+//Route::livewire('/aulas', 'pages::aulas.index')
+    //->name('desarrolladora.index');

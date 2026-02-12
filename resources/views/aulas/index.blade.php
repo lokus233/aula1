@@ -30,6 +30,8 @@
                     <td>{{ $aula->fecha_fin}}</td>
 
                     <td>
+                        <a href="{{ route('aulas.show', $aula) }}" class="btn btn-soft btn-info">Ver aula</a>
+
                         @can('esAdmin')
                         <a href="{{ route('aulas.edit', $aula->id) }}" class="btn btn-sm btn-warning">Editar</a>
 
