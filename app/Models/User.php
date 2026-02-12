@@ -52,3 +52,4 @@ class User extends Authenticatable
         return $this->belongsToMany(Aula::class);
     }
 }
+//Un usuario puede tener muchas aulas y una aula puede tener muchos usuarios

@@ -22,3 +22,6 @@ class Aula extends Model
         return $this->belongsToMany(User::class);
     }
 }
+
+
+//Un usuario puede tener muchas aulas
